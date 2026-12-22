@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Bloquear páginas de error y archivos antiguos
+Disallow: /error/
+Disallow: /indexold.html
+
+# Ubicación del Sitemap oficial
+Sitemap: https://rutaydestino.byethost13.com/sitemap.xml

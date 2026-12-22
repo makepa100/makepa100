@@ -1,0 +1,39 @@
+document.addEventListener("DOMContentLoaded", () => {
+    // 🛠️ SELECTORES OPTIMIZADOS: Se sincronizó 'site-nav' con el ID real de tus páginas HTML
+    const menuToggle = document.querySelector('.menu-toggle');
+    const siteNavigation = document.getElementById('site-nav'); 
+    const dropdownTriggers = document.querySelectorAll('.dropdown-nav__trigger');
+
+    // 1. CONTROL DEL MENÚ HAMBURGUESA PRINCIPAL
+    if (menuToggle && siteNavigation) {
+        menuToggle.addEventListener('click', () => {
+            // Sincronizado dinámicamente con la clase '.navOpen' de tu style.css
+            const isOpen = siteNavigation.classList.toggle('navOpen');
+            
+            // Control visual alternativo y accesibilidad nativa para lectores de pantalla
+            menuToggle.classList.toggle('menu-toggle--open');
+            menuToggle.setAttribute('aria-expanded', isOpen);
+        });
+    }
+
+    // 2. CONTROL DE LOS SUBMENÚS DESPLEGABLES (Europa / España)
+    if (dropdownTriggers.length > 0) {
+        dropdownTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const isSubmenuOpen = trigger.getAttribute('aria-expanded') === 'true';
+                
+                // Alterna el estado del elemento actual
+                trigger.setAttribute('aria-expanded', String(!isSubmenuOpen));
+                trigger.classList.toggle('dropdown-nav__trigger--active');
+
+                // Cierra automáticamente los demás submenús abiertos para evitar solapamientos
+                dropdownTriggers.forEach(otherTrigger => {
+                    if (otherTrigger !== trigger) {
+                        otherTrigger.setAttribute('aria-expanded', 'false');
+                        otherTrigger.classList.remove('dropdown-nav__trigger--active');
+                    }
+                });
+            });
+        });
+    }
+});

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+
+<head>
+	<title>Ruta y Destino | Bitácora de Viajes y Rutas en Coche</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+	<meta name="description" content="Ruta y Destino: descubre las mejores guías de viaje y rutas en coche por España y Europa. Planifica tu destino, camping y escapadas con las experiencias de Manuel y Lucía.">
+	<meta name="author" content="Manuel y Lucia">
+	<meta name="keywords" content="ruta y destino, rutas en coche, guías de viaje, camping europa, viajar por españa, planificación de viajes, blog de viajes">
+	<link rel="canonical" href="https://rutaydestino.byethost13.com/">
+	
+	<!-- Conexiones a carpetas de estilos -->
+	<link rel="stylesheet" href="/css/styles.css"> 
+	<link rel="stylesheet" href="css/style.css?v=1.3">
+	<link rel="icon" href="imagen/mapa.ico" type="image/ico">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
+
+	<!-- OPEN GRAPH Y TWITTER CARD PARA IDENTIDAD DE MARCA EN BUSCADORES Y REDES -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Ruta y Destino">
+	<meta property="og:title" content="Ruta y Destino | Bitácora de Viajes y Rutas en Coche">
+	<meta property="og:description" content="Ruta y Destino: descubre las mejores guías de viaje y rutas en coche por España y Europa. Planifica tu destino, camping y escapadas con las experiencias de Manuel y Lucía.">
+	<meta property="og:url" content="https://rutaydestino.byethost13.com/">
+	<meta property="og:image" content="https://ibb.co">
+	<meta property="og:image:alt" content="Ruta y Destino - Mapa de rutas y viajes por España y Europa">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Ruta y Destino | Bitácora de Viajes y Rutas en Coche">
+	<meta name="twitter:description" content="Ruta y Destino: descubre las mejores guías de viaje y rutas en coche por España y Europa. Planifica tu destino, camping y escapadas con las experiencias de Manuel y Lucía.">
+	<meta name="twitter:image" content="https://ibb.co">
+	
+	<!-- Scripts diferidos para mejorar el tiempo de carga y rendimiento de la página -->
+	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" defer></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" defer></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" defer></script>
+
+	<!-- Datos estructurados corregidos a formato WebSite (Válido en Google Search Console) -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@graph": [
+			{
+				"@type": "WebSite",
+				"@id": "https://byethost13.com",
+				"name": "Ruta y Destino",
+				"alternateName": ["Rutas y Destino", "Ruta y Destino Viajes"],
+				"url": "https://rutaydestino.byethost13.com/",
+				"description": "Bitácora de viajes y guías de rutas en coche por España y Europa de Manuel y Lucía.",
+				"inLanguage": "es-ES",
+				"publisher": {
+					"@type": "Organization",
+					"name": "Ruta y Destino",
+					"url": "https://rutaydestino.byethost13.com/",
+					"logo": {
+						"@type": "ImageObject",
+						"url": "https://ibb.co"
+					}
+				}
+			},
+			{
+				"@type": "WebPage",
+				"@id": "https://byethost13.com",
+				"url": "https://rutaydestino.byethost13.com/",
+				"name": "Ruta y Destino | Bitácora de Viajes y Rutas en Coche",
+				"isPartOf": {
+					"@id": "https://byethost13.com"
+				},
+				"primaryImageOfPage": {
+					"@type": "ImageObject",
+					"url": "https://ibb.co"
+				}
+			}
+		]
+	}
+	</script>
+</head>
+
+<body>
+    <header>
+        <div class="contenedor">
+            <h4 class="logo">Ruta y Destino</h4>
+        </div>
+        <div class="menu-toggle" onclick="cambiarClase()">
+            <div class="hamburguer"></div>
+        </div>
+    </header>
+ <article>
+		<header>
+			<div id="banderas">
+                <img src="./imagen/globo.gif" alt="Globo terráqueo animado de Ruta y Destino - Guías de viaje y rutas" title="Ruta y Destino">
+            </div>
+			<div class="cabecera">
+				<h1>Ruta y Destino</h1>
+			</div>
+			<nav class="hidden" aria-label="Menú principal de destinos">
+				<script>
+				function mostrar() {
+					var div = document.getElementById('flotante');
+					div.style.visibility = 'hidden';
+					var ul1 = document.getElementById('flotant');
+					ul1.style.visibility = '';
+					var ul2 = document.getElementById('flotan');
+					ul2.style.visibility = '';
+				}
+
+				function cerrar() {
+					var div = document.getElementById('flotante');
+					div.style.visibility = '';
+					var ul1 = document.getElementById('flotant');
+					ul1.style.visibility = 'hidden';
+					var ul2 = document.getElementById('flotan');
+					ul2.style.visibility = 'hidden';
+				}
+				</script>
+				<ul class="menu">
+	<li class="item">
+		<a href="javascript:mostrar();" aria-haspopup="true" title="Desplegar rutas por países de Europa">Europa ▼</a>
+		<ul id="flotant" style="visibility:hidden;">
+			<li><a href="/alemania/" title="Rutas y guías de viaje por Alemania">Alemania</a></li>
+			<li><a href="/chequia/" title="Rutas y guías de viaje por Chequia">Chequia</a></li>
+			<li><a href="/francia/" title="Rutas y guías de viaje por Francia">Francia</a></li>
+			<li><a href="/italia/" title="Rutas y guías de viaje por Italia">Italia</a></li>
+			<li><a href="/portugal/" title="Rutas y guías de viaje por Portugal">Portugal</a></li>
+			<li><a href="/rusia/" title="Rutas y guías de viaje por Rusia">Rusia</a></li>
+			<li><a href="/suiza/" title="Rutas y guías de viaje por Suiza">Suiza</a></li>			
+		</ul>
+	</li>
+	<li class="item">
+		<a href="javascript:mostrar();" aria-haspopup="true" title="Desplegar rutas por comunidades de España">España ▼</a>
+		<ul id="flotan" style="visibility:hidden;">
+			<li><a href="/espana/andalucia.html" title="Rutas y guías de viaje por Andalucía">Andalucía</a></li>
+			<li><a href="/espana/aragon.html" title="Rutas y guías de viaje por Aragón">Aragón</a></li>
+			<li><a href="/espana/asturias.html" title="Rutas y guías de viaje por Asturias">Asturias</a></li>
+			<li><a href="/espana/cantabria.html" title="Rutas y guías de viaje por Cantabria">Cantabria</a></li>
+			<li><a href="/espana/catalunya.html" title="Rutas y guías de viaje por Catalunya">Catalunya</a></li>
+			<li><a href="/espana/castillaleon.html" title="Rutas y guías de viaje por Castilla y León">Castilla y León</a></li>
+			<li><a href="/espana/madrid.html" title="Rutas y guías de viaje por Madrid">Madrid</a></li>
+			<li><a href="/espana/murcia.html" title="Rutas y guías de viaje por Murcia">Murcia</a></li>
+			<li><a href="/espana/navarra.html" title="Rutas y guías de viaje por Navarra">Navarra</a></li>
+			<li><a href="/espana/paisvasco.html" title="Rutas y guías de viaje por País Vasco">País Vasco</a></li>
+			<li><a href="/espana/valencia.html" title="Rutas y guías de viaje por Valencia">Valencia</a></li>
+		</ul>
+	</li>
+</ul>
+				<div id="flotante" class="fotoOculta" style="visibility:visible;">
+					<picture onclick="cerrar();" style="cursor: pointer;">
+						<source srcset="imagen/mapamundi.jpg" media="(min-width: 700px)">
+						<img src="imagen/mapamundis.jpg" alt="Mapamundi de Ruta y Destino - Guías de viaje y rutas por España y Europa" title="Ruta y Destino">
+					</picture>
+				</div>
+			</nav>
+<!--<script>
+function cambiarClase() {
+    // 1. Buscamos el menú móvil usando su clase (así no dependemos de que tenga ID o no)
+    var menu = document.querySelector('.site-nav');
+    if (menu) {
+        menu.classList.toggle('navOpen');
+    }
+    
+    // 2. Buscamos el botón de la hamburguesa usando su clase nativa
+    var boton = document.querySelector('.menu-toggle');
+    if (boton) {
+        boton.classList.toggle('navOpen');
+    }
+}
+</script>-->
+				<nav id="site-nav" class="site-nav" aria-label="Menú móvil de países">
+				<ul>
+					<li><a href="/alemania/" title="Rutas y guías de viaje por Alemania"><i class="icon-alemania site-nav--icon" aria-hidden="true"></i>Alemania</a></li>
+					<li><a href="/chequia/" title="Rutas y guías de viaje por Chequia"><i class="icon-praga site-nav--icon" aria-hidden="true"></i>Chequia</a></li>
+					<li><a href="/francia/" title="Rutas y guías de viaje por Francia"><i class="icon-francia site-nav--icon" aria-hidden="true"></i>Francia</a></li>
+					<li><a href="/italia/" title="Rutas y guías de viaje por Italia"><i class="icon-coliseo site-nav--icon" aria-hidden="true"></i>Italia</a></li>
+					<li><a href="/portugal/" title="Rutas y guías de viaje por Portugal"><i class="icon-portugal site-nav--icon" aria-hidden="true"></i>Portugal</a></li>
+					<li><a href="/rusia/" title="Rutas y guías de viaje por Rusia"><i class="icon-moscu site-nav--icon" aria-hidden="true"></i>Rusia</a></li>
+					<li><a href="/suiza/" title="Rutas y guías de viaje por Suiza"><i class="icon-montanas site-nav--icon" aria-hidden="true"></i>Suiza</a></li>
+					<li><a href="/espana/" title="Rutas y guías de viaje por España"><i class="icon-puerta-de-alcala site-nav--icon" aria-hidden="true"></i>España</a></li>
+				</ul>
+			</nav>
+		</header>
+		<!-- MAPA INDEPENDIENTE DE LA VERSIÓN MÓVIL -->
+		<div class="fotoOcultados">
+			<picture>
+				<source srcset="imagen/mapamundi.jpg" media="(min-width: 700px)">
+				<img src="imagen/mapamundis.jpg" alt="Mapamundi de Ruta y Destino - Planificación de rutas en coche por España y Europa" title="Mapamundi Ruta y Destino">
+			</picture>
+		</div>
+		<div class="estilo">
+				<p><em> Los <strong>viajes</strong> comienzan con la decisión del lugar,<br> 
+						las mejores <strong>rutas</strong> y el tiempo en <strong>destino</strong>.<br>
+						Semanas de planificación que también son parte del <strong>viaje</strong>,<br> 
+						descubrir <strong>rutas</strong> y senderos donde sentirnos libres y llegar 
+						a nuestro <strong>destino</strong> para disfrutar de ese momento único,
+						que solo tienes cuando aquello que fueron líneas y coordenadas se convierten 
+						en realidad.
+				</em></p>
+			</div>
+				<aside>
+				   <h2>Ruta y Destino</h2>
+				</aside>
+    </article>
+	<footer>
+	<!-- LightWidget WIDGET 
+	<div id="ig-footer"><div id="null-instagram-feed-2" class="instagram-widget null-instagram-feed">
+	<h4 class="instagram-title">@MAQUEPA100</h4>
+	<script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script>
+	<iframe src="https://lightwidget.com" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:40%;border:0;overflow:hidden;"></iframe>
+	</div>
+	</div>-->
+	</footer>
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster 
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>-->
+    <script src="js/app.js"></script>
+	<script>
+function cambiarClase() {
+    // 1. Despliega el menú azul
+    var menu = document.getElementById('site-nav');
+    if (menu) {
+        menu.classList.toggle('navOpen');
+    }
+    
+    // 2. Activa la animación de las rayas
+    var boton = document.querySelector('.menu-toggle');
+    if (boton) {
+        boton.classList.toggle('navOpen');
+    }
+}
+</script>
+	
+</body>
+</html>
