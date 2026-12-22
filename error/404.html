@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Página no encontrada | Ruta y Destino</title>
+    
+    <meta name="description" content="La página que buscas en Ruta y Destino no está disponible. Vuelve al inicio para seguir explorando nuestras rutas de viaje.">
+    <meta name="author" content="Manuel y Lucía">
+    <meta name="theme-color" content="#313efb">
+    <meta name="robots" content="noindex">
+    <!-- Rutas relativas para cargar correctamente desde una subcarpeta de error -->
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+    <link rel="icon" href="../imagen/mapa.ico" type="image/x-icon">
+    
+    <!-- Enlace corregido y optimizado a Google Fonts para cargar la fuente Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;900&display=swap" rel="stylesheet">
+    
+    <!-- Script optimizado y no bloqueante -->
+    <script src="../js/navigation.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Encabezado con Flexbox Unificado (Estilo minimalista consistente con tus subpáginas) -->
+    <header class="main-header">
+        <div class="main-header__container">
+            
+            <!-- Botón de retorno a la Portada (Hereda el estilo elástico y los nuevos colores azul/cian) -->
+            <nav aria-label="Navegación de retorno">
+               <a id="boton-retro" href="/">Inicio</a>
+            </nav>
+            
+        </div>
+    </header>
+
+    <!-- Contenido Principal del Mensaje de Error -->
+    <main class="main-content">
+        <!-- Se preserva la clase .cabecera para respetar las tipografías y el centrado del CSS global -->
+        <article class="cabecera">
+            <h1>Ruta y Destino</h1>
+            
+            <!-- Imagen optimizada con lazy loading y dimensiones explícitas para evitar saltos (CLS) -->
+            <img src="../imagen/camping.gif" alt="Campamento de Ruta y Destino" title="Página no encontrada (Error 404)" loading="lazy" width="300" height="200">
+            
+            <!-- 🛠️ CORRECCIÓN SEMÁNTICA: Separado en párrafos independientes para un renderizado de texto elástico limpio -->
+            <p>¡Ups! <br>Página no disponible</p>
+            <p>The page cannot be found</p>
+        </article>
+    </main>
+
+</body>
+</html>
