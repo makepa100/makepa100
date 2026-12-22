@@ -1,0 +1,103 @@
+@font-face {
+  font-family: 'monumentos';
+  src:  url('fonts/monumentos.eot?f2jzw0');
+  src:  url('fonts/monumentos.eot?f2jzw0#iefix') format('embedded-opentype'),
+    url('fonts/monumentos.ttf?f2jzw0') format('truetype'),
+    url('fonts/monumentos.woff?f2jzw0') format('woff'),
+    url('fonts/monumentos.svg?f2jzw0#monumentos') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'monumentos' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-praga:before {
+  content: "\e909";
+}
+.icon-moscu:before {
+  content: "\e90a";
+}
+.icon-francia:before {
+  content: "\e900";
+}
+.icon-sagrada-familia:before {
+  content: "\e901";
+}
+.icon-cordoba:before {
+  content: "\e902";
+}
+.icon-alhambra:before {
+  content: "\e903";
+}
+.icon-alhambra-1:before {
+  content: "\e904";
+}
+.icon-sagrada-familia-1:before {
+  content: "\e905";
+}
+.icon-playa-la-concha-espana:before {
+  content: "\e906";
+}
+.icon-espana:before {
+  content: "\e907";
+}
+.icon-portugal:before {
+  content: "\e908";
+}
+.icon-alemaniaone:before {
+  content: "\e90b";
+}
+.icon-alemania:before {
+  content: "\e90c";
+}
+.icon-suiza:before {
+  content: "\e90d";
+}
+.icon-panteon:before {
+  content: "\e90e";
+}
+.icon-templo-griego:before {
+  content: "\e90f";
+}
+.icon-coliseo:before {
+  content: "\e910";
+}
+.icon-puerta-de-alcala:before {
+  content: "\e911";
+}
+.icon-catedral-de-burgos:before {
+  content: "\e912";
+}
+.icon-cordoba1:before {
+  content: "\e913";
+}
+.icon-sagrada-familia1:before {
+  content: "\e914";
+}
+.icon-alcala-gate-espana:before {
+  content: "\e915";
+}
+.icon-alpes:before {
+  content: "\e918";
+}
+.icon-montana:before {
+  content: "\e919";
+}
+.icon-montanas:before {
+  content: "\e91a";
+}

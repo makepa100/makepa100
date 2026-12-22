@@ -1,0 +1,55 @@
+img { 
+    max-width: 100%;
+    height: auto;
+    margin-top: 2%;
+    border: none !important;            /* Elimina marcos artificiales oscuros */
+    border-radius: 12px !important;     /* Esquinas redondeadas suaves */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06) !important; /* Efecto flotante sutil */
+}
+
+.fotoOculta {
+    margin-top: 3em;
+    text-align: center;
+    width: 100%;
+}
+
+.fotoOculta img {
+    border: none !important;
+    border-radius: 16px !important;
+    height: 300px;
+    max-width: 100%;
+    width: 1000px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08) !important;
+}comoestaba antes del cambio
+
+.fotoOcultados {
+    margin-top: 0;
+    text-align: center;
+    width: 100%;
+}
+
+.fotoOcultados img {
+    border: none !important;
+    border-radius: 16px !important;
+    height: 250px;
+    visibility: visible;
+}
+
+.estilo { 
+    text-align: center;
+    margin-top: 2%;
+}
+
+.estilo img {
+    width: 295px;
+}
+
+.estilo img.foto {
+    width: 195px;
+    height: 295px;
+}
+
+.estilo img.aumento {
+    width: 350px;
+    height: 250px;
+}
